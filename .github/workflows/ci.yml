@@ -21,6 +21,7 @@ jobs:
           - "tests/minimal"
           - "tests/addon"
           - "tests/warp-drive"
+          - "tests/no-babel-config"
 
     steps:
       - uses: wyvox/action@v2

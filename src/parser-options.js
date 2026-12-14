@@ -17,12 +17,7 @@ export function esm(root) {
           ecmaVersion: 'latest',
           requireConfigFile: false,
           babelOptions: {
-            plugins: [
-              [
-                '@babel/plugin-proposal-decorators',
-                { decoratorsBeforeExport: true },
-              ],
-            ],
+            parserOpts: { plugins: ['decorators', 'decoratorAutoAccessors'] },
           },
         },
     ts: {
